@@ -45,7 +45,7 @@
 - 手册：[中文](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Handbook_ZH.pdf) · [English](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Handbook_EN.pdf)
 - 完整教程包：[中文 v0.4.0](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Tutorial_ZH_v0.4.0.zip) · [English v0.4.0](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Tutorial_EN_v0.4.0.zip)
 
-每个包内含 16 页手册（PDF + 离线 HTML）、4 分 42 秒配音操作课、两份练习工程。教程包**不含插件本体**，插件请从上面的下载入口获取。教程录制于 0.3.0 界面，0.4.0 无行为变更。
+每个包内含 16 页手册（PDF + 离线 HTML）、4 分 42 秒配音操作课、两份练习工程。两份是同一模型的两个阶段：起步文件 4 根物理骨，完成版 8 根，手册第 14 页要用完成版。教程包**不含插件本体**，插件请从上面的下载入口获取。教程录制于 0.3.0 界面，0.4.0 无行为变更。
 
 ## 下载
 

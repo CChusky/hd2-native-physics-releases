@@ -52,7 +52,7 @@ the private project.
 - Handbooks: [English](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Handbook_EN.pdf) · [中文](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Handbook_ZH.pdf)
 - Full bundles: [English v0.4.0](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Tutorial_EN_v0.4.0.zip) · [中文 v0.4.0](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Tutorial_ZH_v0.4.0.zip)
 
-Each bundle has the 16-page handbook (PDF + offline HTML), the 4 min 42 s voiced walkthrough, and two practice scenes. The add-on itself is not inside the tutorial bundles — download it above. Tutorials were recorded against the 0.3.0 interface; the 0.4.0 add-on has no behavioural change.
+Each bundle has the 16-page handbook (PDF + offline HTML), the 4 min 42 s voiced walkthrough, and two practice scenes. The scenes are the same model at two stages: the starter has 4 physics bones, the finished one has 8 and is used on page 14 of the handbook. The add-on itself is not inside the tutorial bundles — download it above. Tutorials were recorded against the 0.3.0 interface; the 0.4.0 add-on has no behavioural change.
 
 ## Download
 
