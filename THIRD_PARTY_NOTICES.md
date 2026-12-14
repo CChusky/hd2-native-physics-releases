@@ -43,9 +43,10 @@ basis for that use, and whether it is redistributed here.
 - **Scope of use**: functional reference data used by `core/preflight.py` to validate that an
   exported skeleton has the expected bones.
 - **Basis**: game-derived reference data. It is **not** licensed by this project and is not
-  claimed as project property. See [docs/GAME_DATA_REVIEW.md](docs/GAME_DATA_REVIEW.md).
-- **Redistributed here**: present in the repository and in authorized builds as functional data.
-  Any public build must regenerate it locally with `tools/gen_avatar_bones.py` instead.
+  claimed as project property. The distribution right remains unresolved.
+- **Not included in public builds**: this file is absent from the 0.4.0 package and from this
+  repository. The package ships `tools/gen_avatar_bones.py`; users generate the table locally
+  from their own game data and point the add-on at it with `HD2_AVATAR_BONES`.
 
 ## External tools referenced by `tools/`
 
