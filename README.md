@@ -47,6 +47,13 @@ Characters whose physics was authored with this add-on, captured in-game by the 
 [`trailer.mp4`](trailer.mp4) — 60 seconds, English UI and captions. Full walkthroughs ship with
 the private project.
 
+## Tutorials
+
+- Handbooks: [English](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Handbook_EN.pdf) · [中文](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Handbook_ZH.pdf)
+- Full bundles: [English v0.4.0](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Tutorial_EN_v0.4.0.zip) · [中文 v0.4.0](https://github.com/CChusky/hd2-native-physics-releases/releases/download/v0.4.0/HD2_Tutorial_ZH_v0.4.0.zip)
+
+Each bundle has the handbook (PDF + offline HTML), the 4 min 42 s walkthrough (voiced and silent), two practice scenes, and the narration script/SRT/timeline. The add-on itself is not inside the tutorial bundles — download it above. Tutorials were recorded against the 0.3.0 interface; the 0.4.0 add-on has no behavioural change.
+
 ## Download
 
 Latest release: <https://github.com/CChusky/hd2-native-physics-releases/releases>
