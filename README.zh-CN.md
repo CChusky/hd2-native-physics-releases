@@ -25,6 +25,17 @@
 | ![同一横杆两条挂带](screenshots/scene-01.png) | ![整链调参](screenshots/scene-02.png) |
 | ![诊断](screenshots/scene-03.png) | ![面板](screenshots/panel.png) |
 
+## 游戏内效果
+
+用本插件制作物理的角色，实机截图由作者提供。
+
+| | |
+| --- | --- |
+| ![角色界面](screenshots/game-01.jpg) | ![狼形角色](screenshots/game-02.jpg) |
+| ![街上的龙形角色](screenshots/game-03.jpg) | ![车站旁的龙形角色](screenshots/game-04.jpg) |
+
+[`gameplay.mp4`](gameplay.mp4) —— 37 秒实机录像。
+
 ## 演示
 
 [`trailer.mp4`](trailer.mp4) —— 60 秒，英文界面与字幕。完整 4 分 42 秒版本随私有项目分发。

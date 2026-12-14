@@ -31,6 +31,17 @@ plus a compact physics state machine into an HD2SDK-CommunityEdition ActivePatch
 | ![Two straps on one rail](screenshots/scene-01.png) | ![Chain tuning](screenshots/scene-02.png) |
 | ![Diagnostics](screenshots/scene-03.png) | ![Panel](screenshots/panel.png) |
 
+## In-game results
+
+Characters whose physics was authored with this add-on, captured in-game by the author.
+
+| | |
+| --- | --- |
+| ![Character screen](screenshots/game-01.jpg) | ![Wolf character](screenshots/game-02.jpg) |
+| ![Dragon on the street](screenshots/game-03.jpg) | ![Dragon by the car](screenshots/game-04.jpg) |
+
+[`gameplay.mp4`](gameplay.mp4) — 37 seconds of in-game footage.
+
 ## Demo
 
 [`trailer.mp4`](trailer.mp4) — 60 seconds, English UI and captions. Full walkthroughs ship with
