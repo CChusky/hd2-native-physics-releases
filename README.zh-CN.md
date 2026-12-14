@@ -61,6 +61,14 @@
 
 patch 读写需要 HD2SDK-CommunityEdition。
 
+## 署名（可选）
+
+署名欢迎，但从不强制——许可没有这项要求。愿意标注时可以用这个格式：
+
+**使用工具**
+- HD2 Native Physics — 作者：CChusky
+- 项目主页：https://github.com/CChusky/hd2-native-physics-releases
+
 ## 支持这个项目
 
 两项都完全自愿，是否赞助都不影响使用。

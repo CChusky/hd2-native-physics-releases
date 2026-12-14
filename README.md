@@ -68,6 +68,15 @@ The release page shows the Personal Use License; downloading a build means you a
 
 Patch read/write requires HD2SDK-CommunityEdition.
 
+## Crediting the tool (optional)
+
+Credit is welcome but never required — the licence does not ask for it. If you want to credit the
+tool, this format works:
+
+**Tools Used**
+- HD2 Native Physics — by CChusky
+- Official project: https://github.com/CChusky/hd2-native-physics-releases
+
 ## Support the project
 
 Both are optional. The add-on stays free either way.
