@@ -68,6 +68,12 @@ The release page shows the Personal Use License; downloading a build means you a
 
 Patch read/write requires HD2SDK-CommunityEdition.
 
+## Updates
+
+Install 0.4.3 manually once if you have an older build. With Blender's **Allow Online Access** on, the add-on checks at startup. Use **Check for updates** at the bottom of the sidebar or install a newer version from the banner at the top. In the add-on preferences you can disable startup checks or opt into automatic installation. Restart Blender after an update.
+
+Chinese Blender locales try gh-proxy.com first. Other locales try GitHub first. If the first route fails, the other is tried. These services receive public release requests, including your IP address. No project data is uploaded. The installer requires a SHA-256 digest from GitHub itself. If verification is unavailable, use the official release page. Backups are kept under `scripts/hd2_physics_backups` in the Blender user folder.
+
 ## Crediting the tool (optional)
 
 Credit is welcome but never required — the licence does not ask for it. If you want to credit the
