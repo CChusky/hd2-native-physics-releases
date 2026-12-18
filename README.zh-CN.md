@@ -1,7 +1,8 @@
 # HD2 骨骼物理
 
-《绝地潜兵 2》**原生物理骨**的免费 Blender 4.3 插件：建链调参、原生求解器预览、逐帧诊断，
-并把自定义骨骼与紧凑物理状态机写进 HD2SDK-CommunityEdition 的 ActivePatch。
+[下载最新版](https://github.com/CChusky/hd2-native-physics-releases/releases/latest) · [English](README.md)
+
+《绝地潜兵 2》原生骨骼物理插件，**Blender 4.x 和 5.x 共用一个安装包**。可以建链调参、预览运动、逐帧诊断跳变，并把自定义骨骼和物理状态机写进 HD2SDK-CommunityEdition 的 ActivePatch。
 
 - **个人使用免费。** 用插件制作并发布自己的 HD2 Mod 明确允许，不需要额外许可。
 - **不需要赞助。** 下载与许可见下。
@@ -49,21 +50,23 @@
 
 ## 下载
 
-最新发行版：<https://github.com/CChusky/hd2-native-physics-releases/releases>
+在[最新发行页](https://github.com/CChusky/hd2-native-physics-releases/releases/latest)的 Assets 区域选择以 **hd2_native_physics** 开头的 ZIP，保留压缩状态。
 
 发布页会展示个人使用许可；下载即表示接受。
 
 ## 安装
 
-1. Blender 4.3：Edit → Preferences → Add-ons → Install…，选择插件 ZIP。
+1. 打开「编辑 → 偏好设置 → 插件」。Blender 4.0–4.1 点「安装」，4.2 及以后从右上角下拉菜单选「从磁盘安装」，选择插件 ZIP。
 2. 启用 **HD2 Bone Physics**。
 3. 3D 视图按 N，切到 **HD2 Physics** 面板。
 
-patch 读写需要 HD2SDK-CommunityEdition。
+0.4.4 已在 Windows x64 上测试 Blender 4.0.2、4.1.1、4.2.0、4.3.0、4.4.3、4.5.0、5.0.0、5.1.0、5.2.0 和 5.3.0。
+
+建链和预览可独立使用。补丁读写需要 HD2SDK-CommunityEdition。搭配 SDKCE 3.12.1 制作补丁时推荐 **Blender 4.5 LTS 或 5.2**。该版 SDK 在 5.3 隐藏自己的操作面板，在 5.1 提示性能下降。
 
 ## 更新
 
-使用旧版时，先手动安装一次 0.4.3。Blender 开启「允许在线访问」后，插件默认在启动时检查更新。侧栏底部可手动检查，有新版时顶部会出现安装按钮。在插件偏好设置中可关闭启动检查，或开启「自动安装已验证的更新」。更新后重启 Blender 生效。
+已有 0.4.3 或更新版本时，点侧栏底部的「检查更新」，从顶部提示安装后重启 Blender。更早的版本需手动安装一次。Blender 4.0–4.1 仅支持手动检查。4.2 及以后需开启「允许在线访问」，插件偏好设置中可关闭启动检查，或开启「自动安装已验证的更新」。
 
 中文界面优先尝试 gh-proxy.com，其他语言优先尝试 GitHub。首选线路失败时切换到另一条。两站可见公开发行请求和访问者的 IP 地址，插件不会上传工程数据。安装前必须从 GitHub 官方取得 SHA-256 校验值。无法验证时可从官方发行页手动下载。旧版备份保存在 Blender 用户目录的 `scripts/hd2_physics_backups` 下。
 

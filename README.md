@@ -1,8 +1,10 @@
 # HD2 Native Physics
 
-A free Blender 4.3 add-on for **native** Helldivers 2 bone physics: build and tune `Jiggle`
-chains, preview with the decompiled full-chain solver, run diagnostics, and write custom bones
-plus a compact physics state machine into an HD2SDK-CommunityEdition ActivePatch.
+[Download the latest release](https://github.com/CChusky/hd2-native-physics-releases/releases/latest) · [中文说明](README.zh-CN.md)
+
+HD2 Bone Physics supports **Blender 4.x and 5.x in one ZIP**. Build and tune native
+Helldivers 2 `Jiggle` chains, preview motion, diagnose jumps, and write custom bones
+and a compact physics state machine to an HD2SDK-CommunityEdition ActivePatch.
 
 - **Free for personal use.** Publishing your own HD2 mods made with the add-on is explicitly
   allowed and needs no permission.
@@ -56,21 +58,23 @@ Each bundle has the 16-page handbook (PDF + offline HTML), the 4 min 42 s voiced
 
 ## Download
 
-Latest release: <https://github.com/CChusky/hd2-native-physics-releases/releases>
+Select the **hd2_native_physics** ZIP under Assets on the [latest release](https://github.com/CChusky/hd2-native-physics-releases/releases/latest). Leave the ZIP compressed.
 
 The release page shows the Personal Use License; downloading a build means you accept it.
 
 ## Install
 
-1. Blender 4.3: Edit → Preferences → Add-ons → Install… and pick the add-on ZIP.
+1. Open **Edit → Preferences → Add-ons**. Select **Install…** in Blender 4.0–4.1 or **Install from Disk…** from the drop-down menu in 4.2 and newer. Pick the add-on ZIP.
 2. Enable **HD2 Bone Physics**.
 3. Open the 3D viewport sidebar (N) and switch to the **HD2 Physics** tab.
 
-Patch read/write requires HD2SDK-CommunityEdition.
+Version 0.4.4 was tested on Windows x64 with Blender 4.0.2, 4.1.1, 4.2.0, 4.3.0, 4.4.3, 4.5.0, 5.0.0, 5.1.0, 5.2.0 and 5.3.0.
+
+Preview works independently. Patch read/write requires HD2SDK-CommunityEdition. For SDKCE 3.12.1 we recommend **Blender 4.5 LTS or 5.2**. That SDK hides its own controls on 5.3 and warns about slower performance on 5.1.
 
 ## Updates
 
-Install 0.4.3 manually once if you have an older build. With Blender's **Allow Online Access** on, the add-on checks at startup. Use **Check for updates** at the bottom of the sidebar or install a newer version from the banner at the top. In the add-on preferences you can disable startup checks or opt into automatic installation. Restart Blender after an update.
+With 0.4.3 or newer, use **Check for updates** in the sidebar, install from the banner and restart Blender. Older builds need one manual installation. Blender 4.0–4.1 support manual checks only. On 4.2 and newer, enable **Allow Online Access** for checks. Add-on preferences let you disable startup checks or opt into automatic installation.
 
 Chinese Blender locales try gh-proxy.com first. Other locales try GitHub first. If the first route fails, the other is tried. These services receive public release requests, including your IP address. No project data is uploaded. The installer requires a SHA-256 digest from GitHub itself. If verification is unavailable, use the official release page. Backups are kept under `scripts/hd2_physics_backups` in the Blender user folder.
 
