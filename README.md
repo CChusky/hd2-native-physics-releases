@@ -68,6 +68,8 @@ The release page shows the Personal Use License; downloading a build means you a
 2. Enable **HD2 Bone Physics**.
 3. Open the 3D viewport sidebar (N) and switch to the **HD2 Physics** tab.
 
+With 0.4.5, re-export affected skinned meshes from the original scene to correct stretching around moving bones. Existing patches stay unchanged until re-exported. The export and installer checks for this update ran in Blender 4.3.0 with SDKCE 3.12.1.
+
 Version 0.4.4 was tested on Windows x64 with Blender 4.0.2, 4.1.1, 4.2.0, 4.3.0, 4.4.3, 4.5.0, 5.0.0, 5.1.0, 5.2.0 and 5.3.0.
 
 Preview works independently. Patch read/write requires HD2SDK-CommunityEdition. For SDKCE 3.12.1 we recommend **Blender 4.5 LTS or 5.2**. That SDK hides its own controls on 5.3 and warns about slower performance on 5.1.
