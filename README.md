@@ -74,6 +74,16 @@ Version 0.4.4 was tested on Windows x64 with Blender 4.0.2, 4.1.1, 4.2.0, 4.3.0,
 
 Preview works independently. Patch read/write requires HD2SDK-CommunityEdition. For SDKCE 3.12.1 we recommend **Blender 4.5 LTS or 5.2**. That SDK hides its own controls on 5.3 and warns about slower performance on 5.1.
 
+## Changes in 0.4.6–0.4.10
+
+**0.4.10 includes all changes since 0.4.5.** Install the latest ZIP once and restart Blender. Existing rigs keep their settings until you apply an edit.
+
+- **0.4.10 · Edit Mode crash.** Fixed a Blender crash when you moved a bone during physics playback and pressed Tab to leave Edit Mode. Preview now reads the current rig and rebuilds its cached rest transforms after an edit. The native solver and gravity settings are unchanged.
+- **0.4.9 · Live limit guides.** Show Limit Range stays on during playback. Use Selected Bones Only to isolate the chain you are tuning. The old Hide During Playback option no longer overrides the display switch.
+- **0.4.8 · Natural Sag.** Choose Light, Medium or Strong to orient selected physics bones using mesh weights and their position in the chain. Start with Medium to preview settling and swing. Applying Point Local +X Down afterwards replaces that orientation.
+- **0.4.7 · Pivot protection.** Direction edits preserve parent links and child pivots. If a connected child would move, the tool clears Connected while retaining its parent. It also clears leftover preview rotations before applying the edit.
+- **0.4.6 · Bone direction tools.** Aim the local +X axes of selected physics bones toward world −Z in one action. The panel separates batch edits, single-bone adjustments and chain reshaping.
+
 ## Updates
 
 With 0.4.3 or newer, use **Check for updates** in the sidebar, install from the banner and restart Blender. Older builds need one manual installation. Blender 4.0–4.1 support manual checks only. On 4.2 and newer, enable **Allow Online Access** for checks. Add-on preferences let you disable startup checks or opt into automatic installation.
