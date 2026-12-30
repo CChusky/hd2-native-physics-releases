@@ -62,6 +62,12 @@ Select the **hd2_native_physics** ZIP under Assets on the [latest release](https
 
 The release page shows the Personal Use License; downloading a build means you accept it.
 
+## Saving physics after editing an animation
+
+[0.4.14](https://github.com/CChusky/hd2-native-physics-releases/releases/tag/v0.4.14) · After saving an animation in SDKCE, select the meshes again, run **Check Parts and Read State**, then save physics. Keep the original archive loaded. When the exported skeleton keeps the original bones in order and adds more at the end, the add-on preserves the original BlendMask weights and gives new bones zero weight.
+
+If SDKCE saves a clip against the rig's shorter bone table, the add-on verifies the archive references, bone names, hashes and order before adding missing initial transforms. It keeps the saved keyframes and leaves clips that already match the target unchanged. If the mapping cannot be verified, the write stops. The related errors and review text now follow Blender's interface language.
+
 ## Checking parts after saving Units in SDKCE
 
 In [0.4.13](https://github.com/CChusky/hd2-native-physics-releases/releases/tag/v0.4.13), reselect your meshes after **Save Units**, then click **Check Parts and Read State**. With an independent skeleton, rows marked **[SDK]** use saved bindings and current Blender weights. Lean activation follows mesh attachment parents while checking skinning references directly. Unresolved dependencies keep the full list.
