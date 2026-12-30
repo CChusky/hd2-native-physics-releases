@@ -62,6 +62,12 @@ Select the **hd2_native_physics** ZIP under Assets on the [latest release](https
 
 The release page shows the Personal Use License; downloading a build means you accept it.
 
+## Checking parts after saving Units in SDKCE
+
+In [0.4.13](https://github.com/CChusky/hd2-native-physics-releases/releases/tag/v0.4.13), reselect your meshes after **Save Units**, then click **Check Parts and Read State**. With an independent skeleton, rows marked **[SDK]** use saved bindings and current Blender weights. Lean activation follows mesh attachment parents while checking skinning references directly. Unresolved dependencies keep the full list.
+
+Units missing from the patch, existing skeleton or state machine references, ID swaps, Auto Fill LOD and template editing still use a full check. Shift-click to force a full review. Writing rebuilds the meshes and checks the final activation list before updating the patch.
+
 ## Install
 
 1. Open **Edit → Preferences → Add-ons**. Select **Install…** in Blender 4.0–4.1 or **Install from Disk…** from the drop-down menu in 4.2 and newer. Pick the add-on ZIP.
