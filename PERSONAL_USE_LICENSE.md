@@ -2,9 +2,6 @@
 
 Copyright (c) 2026 CChusky. All rights reserved.
 
-This license covers HD2 Native Physics from the license-migration commit onward (the 0.4.0
-line). Version 0.3.0 remains under the historical terms in [LICENSE-0.3.0.md](LICENSE-0.3.0.md).
-
 ## Definitions
 
 - **Software** — the HD2 Native Physics add-on itself: its source code, compiled files,
